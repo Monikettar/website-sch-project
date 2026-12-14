@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Bookless | Sách</title>
+	<style>
+		* { box-sizing: border-box; }
+		body { margin: 0; color: #ffffff; background: #09090a; font-family: "Times New Roman", Times, serif; font-size: 13px; }
+		header { height: 82px; display: flex; align-items: center; padding: 0 7%; background: #b18629a4; }
+		.brand { font-family: "Times New Roman", Times, serif; font-size: 13px; font-weight: 800; letter-spacing: -1px; }
+		.brand a { color: #FFDB58; text-decoration: none; }
+		.brand a:focus-visible { outline: 3px solid #b18629a4; outline-offset: 4px; }
+		.hero {
+			min-height: 390px; position: relative; display: grid; place-items: center;
+			overflow: hidden; text-align: center; background: #09090a; isolation: isolate;
+		}
+		.hero::before {
+			content: ""; position: absolute; inset: 0; z-index: -1;
+			background: linear-gradient(rgba(24, 23, 20, .45), rgba(24, 23, 20, .45)),
+				url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=85") center 48% / cover;
+			opacity: .58;
+		}
+		.hero-copy { max-width: 720px; padding: 48px 24px; color: #09090a; }
+		.eyebrow { margin: 0 0 12px; font-family: "Times New Roman", Times, serif; font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+		h1 { margin: 0; font-family: "Times New Roman", Times, serif; font-size: 13px; font-weight: 500; line-height: 1.1; }
+		.hero-copy p:last-child { margin: 16px 0 0; font-family: "Times New Roman", Times, serif; font-size: 13px; line-height: 1.6; }
+		main { max-width: 1180px; margin: auto; padding: 66px 28px 80px; }
+		.section-heading { margin-bottom: 30px; text-align: left; }
+		.section-heading h2 { margin: 0 0 8px; font-family: "Times New Roman", Times, serif; font-size: 36px; font-weight: 700; text-decoration: underline; }
+		.section-heading p { margin: 0; color: #ffffff;}
+		.books { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; }
+		.book { min-width: 0; text-align: center; }
+		.book-link { display: block; color: inherit; text-decoration: none; }
+		.book-link:hover .frame { border-color: #ffffff; box-shadow: 0 10px 26px #302a1e32; }
+		.book-link:focus-visible { outline: 3px solid #b18629a4; outline-offset: 5px; }
+		.frame { aspect-ratio: 4 / 5; padding: 9px; background: white; border: 1px solid #e4e0d8; box-shadow: 0 8px 22px #302a1e1c; }
+		.frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+		.book h3 { margin: 16px 0 0; font-family: "Times New Roman", Times, serif; font-size: 13px; line-height: 1.35; }
+		footer { padding: 24px; text-align: center; color: #ffffff; font-family: "Times New Roman", Times, serif; font-size: 13px; background: #09090a; }
+		@media (max-width: 760px) {
+			.books { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; }
+			.books .book:last-child { grid-column: 1 / -1; width: calc(50% - 9px); justify-self: center; }
+			main { padding-top: 48px; }
+		}
+		@media (max-width: 420px) {
+			header { height: 70px; padding-inline: 6%; }
+			.brand { font-size: 13px; }
+			.hero { min-height: 330px; }
+			main { padding-inline: 18px; }
+		}
+	</style>
+</head>
+<body>
+	<header><div class="brand"><a href="Website.html" aria-label="Về trang chủ">Bookless</a></div></header>
+	<section class="hero" aria-label="Chào mừng">
+	</section>
+	<main>
+		<div class="section-heading">
+			<h2 class="section-heading h2">Sách chúng tôi đề xuất</h2>
+			<p>Năm cuốn sách yêu thích cho danh sách đọc của bạn</p>
+		</div>
+		<section class="books" aria-label="Năm cuốn sách đề xuất">
+			<article class="book">
+				<a class="book-link" href="sach/Namiya.html">
+					<div class="frame"><img src="https://upload.wikimedia.org/wikipedia/vi/e/eb/Dieu_ky_dieu_cua_tiem_tap_hoa_Namiya.jpg?utm_source=vi.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" alt="Namiya"></div>
+					<h3>Điều kỳ diệu của tiệm tạp hóa Namiya</h3>
+				</a>
+			</article>
+			<article class="book">
+				<a class="book-link" href="sach/Số Đỏ.html">
+					<div class="frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sodobanindau.jpg/250px-Sodobanindau.jpg?utm_source=vi.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Số đỏ"></div>
+					<h3>Số đỏ</h3>
+				</a>
+			</article>
+			<article class="book">
+				<a class="book-link" href="sach/Tội ác và hình phạt.html">
+					<div class="frame"><img src="https://cdn.hstatic.net/products/200001055148/toi-ac-va-hinh-phat-tb-2025_e1d0b474502a46d7a262214fb58c22e2.jpg" alt="Crime and Punishment"></div>
+					<h3>Tội ác và hình phạt</h3>
+				</a>
+			</article>
+			<article class="book">
+				<a class="book-link" href="sach/the-hobbit.html">
+					<div class="frame"><img src="https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/TheHobbit_FirstEdition.jpg/250px-TheHobbit_FirstEdition.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="The Hobbit"></div>
+					<h3>The Hobbit</h3>
+				</a>
+			</article>
+			<article class="book">
+				<a class="book-link" href="sach/the-great-gatsby.html">
+					<div class="frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Great_Gatsby_Cover_1925_Retouched.jpg/250px-The_Great_Gatsby_Cover_1925_Retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Hình ảnh đại diện cho cuốn The Great Gatsby"></div>
+					<h3>The Great Gatsby</h3>
+				</a>
+			</article>
+		</section>
+	</main>
+	<footer>Bookless · Nơi dành cho những cuốn sách hay</footer>
+</body>
+</html>

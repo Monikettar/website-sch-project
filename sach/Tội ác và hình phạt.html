@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tội ác và hình phạt</title>
+	<style>
+		* { box-sizing: border-box; }
+		body { margin: 0; background: #09090a; color: #fff; font-family: "Times New Roman", Times, serif; font-size: 13px; }
+		header { height: 82px; display: flex; align-items: center; padding: 0 7%; background: #b18629a4; }
+		header a { color: #FFDB58; font-size: 13px; font-weight: 800; letter-spacing: -1px; text-decoration: none; }
+		.book-detail { min-height: calc(100vh - 82px); display: grid; grid-template-columns: 34% 66%; background: #09090a; }
+		.image-panel { min-height: 0; margin: 48px 24px 48px 7%; align-self: start; border: 8px solid #eeece6; box-shadow: 0 10px 24px #302a1e24; }
+		.image-panel img { width: 100%; aspect-ratio: 4 / 5; display: block; object-fit: cover; }
+		.info { width: min(620px, 82%); margin: auto; padding: 48px 0; }
+		h1 { margin: 0 0 28px; font-size: 13px; }
+		.metadata { display: grid; gap: 8px; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid #e4e0d8; }
+		.metadata p { margin: 0; }
+		.tabs { display: flex; flex-direction: column; gap: 10px; }
+		.tab { border: 0; border-bottom: 1px solid #e4e0d8; padding: 14px 0; background: transparent; color: #fff; font: 13px "Times New Roman", Times, serif; text-align: left; cursor: pointer; }
+		.tab.active { font-weight: 700; border-bottom-color: #fff; }
+		.tab:focus-visible { outline: 3px solid #5cfa5c; outline-offset: 3px; }
+		.content { display: none; margin-top: 24px; line-height: 1.7; }
+		.content.active { display: block; }
+		.comment-box { width: 100%; min-height: 140px; padding: 12px; border: 1px solid #77736c; background: #171717; color: #fff; font: 13px "Times New Roman", Times, serif; resize: vertical; }
+		.comment-box::placeholder { color: #b8b8b8; }
+		.back-link { display: inline-block; margin-top: 30px; color: #fff; }
+		.more-books { padding: 40px 7% 56px; border-top: 1px solid #333; }
+		.more-books h2 { margin: 0 0 24px; font-size: 13px; }
+		.more-books-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+		.more-book { color: #fff; text-decoration: none; }
+		.more-book img { width: 100%; aspect-ratio: 4 / 5; display: block; object-fit: cover; border: 5px solid #eeece6; }
+		.more-book span { display: block; margin-top: 10px; }
+		.more-book:hover span { text-decoration: underline; }
+		@media (max-width: 760px) { .book-detail { grid-template-columns: 1fr; } .image-panel { width: calc(100% - 36px); margin: 24px 18px 0; order: -1; } .info { width: calc(100% - 36px); padding: 36px 0; } .more-books-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+	</style>
+</head>
+<body>
+	<header><a href="../Website.html">Bookless</a></header>
+	<main class="book-detail">
+		<figure class="image-panel"><img src="https://cdn.hstatic.net/products/200001055148/toi-ac-va-hinh-phat-tb-2025_e1d0b474502a46d7a262214fb58c22e2.jpg" alt="Bìa sách Tội ác và hình phạt"></figure>
+		<section class="info">
+			<h1>Tội ác và hình phạt</h1>
+			<div class="metadata">
+				<p><strong>Tác Giả:</strong> Fyodor Dostoevsky</p>
+				<p><strong>Thể loại:</strong> Tiểu thuyết tâm lý</p>
+				<p><strong>Nhà xuất bản:</strong> Nhà xuất bản Văn học (ấn bản tiếng Việt)</p>
+			</div>
+			<nav class="tabs" aria-label="Nội dung cuốn sách">
+				<button class="tab active" type="button" data-tab="description" aria-selected="true">Miêu tả</button>
+				<button class="tab" type="button" data-tab="comments" aria-selected="false">Bình Luận</button>
+				<button class="tab" type="button" data-tab="reviews" aria-selected="false">Nhận xét</button>
+			</nav>
+			<div id="description" class="content active"><p>Tiểu thuyết theo chân Rodion Raskolnikov, một cựu sinh viên ở St. Petersburg, sau khi anh phạm tội và vật lộn với mặc cảm, lương tâm cùng hậu quả từ lựa chọn của mình.</p></div>
+			<div id="comments" class="content"><textarea class="comment-box" aria-label="Nhập bình luận" placeholder="Viết bình luận của bạn..."></textarea></div>
+			<div id="reviews" class="content"><p>Một tác phẩm kinh điển của văn học Nga, nổi bật với chiều sâu tâm lý và những câu hỏi về đạo đức, tội lỗi và sự chuộc lỗi.</p></div>
+			<a class="back-link" href="../Website.html">Quay lại trang chính</a>
+		</section>
+	</main>
+	<section class="more-books" aria-label="Các sách khác">
+		<h2>Các cuốn sách khác</h2>
+		<div class="more-books-grid">
+			<a class="more-book" href="Namiya.html"><img src="https://upload.wikimedia.org/wikipedia/vi/e/eb/Dieu_ky_dieu_cua_tiem_tap_hoa_Namiya.jpg?utm_source=vi.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled" alt="Bìa sách Điều kỳ diệu của tiệm tạp hóa Namiya"><span>Điều kỳ diệu của tiệm tạp hóa Namiya</span></a>
+			<a class="more-book" href="Số Đỏ.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sodobanindau.jpg/250px-Sodobanindau.jpg?utm_source=vi.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" alt="Bìa sách Số đỏ"><span>Số đỏ</span></a>
+			<a class="more-book" href="the-hobbit.html"><img src="https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/TheHobbit_FirstEdition.jpg/250px-TheHobbit_FirstEdition.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" alt="Bìa ấn bản đầu tiên của The Hobbit"><span>The Hobbit</span></a>
+			<a class="more-book" href="the-great-gatsby.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Great_Gatsby_Cover_1925_Retouched.jpg/250px-The_Great_Gatsby_Cover_1925_Retouched.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" alt="Bìa ấn bản năm 1925 của The Great Gatsby"><span>The Great Gatsby</span></a>
+		</div>
+	</section>
+	<script>
+		document.querySelectorAll(".tab").forEach((tab) => tab.addEventListener("click", () => {
+			document.querySelectorAll(".tab").forEach((item) => { item.classList.remove("active"); item.setAttribute("aria-selected", "false"); });
+			document.querySelectorAll(".content").forEach((content) => content.classList.remove("active"));
+			tab.classList.add("active"); tab.setAttribute("aria-selected", "true");
+			document.getElementById(tab.dataset.tab).classList.add("active");
+		}));
+	</script>
+</body>
+</html>
